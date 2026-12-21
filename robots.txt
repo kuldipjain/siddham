@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://siddhamwindows.onrender.com/sitemap.xml
